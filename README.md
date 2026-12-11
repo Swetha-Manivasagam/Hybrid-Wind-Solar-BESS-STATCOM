@@ -45,16 +45,10 @@ NIWE_Hybrid_Wind_Solar_GitHub/
     └── README.md
 ```
 
-## Important note on results and code
 
-The submitted report explicitly states that detailed site-specific simulation was beyond its scope and that the numerical results are illustrative estimates informed by comparable published studies. The MATLAB screenshot on page 19 is included as a figure from the report, but the underlying `.m` source files and original input dataset were not included in the uploaded report.
-
-For that reason, this repository does **not** present newly written or inferred code as the original internship simulation, and it does not describe the illustrative estimates as validated field results. The `MATLAB_Code/` and `data/` folders explain what is needed to add reproducible source code and input data later.
 
 ## Source
 
 Prepared from the internship report submitted to the National Institute of Wind Energy (NIWE), Chennai. The report title page identifies the project as a study of a hybrid wind–solar system with BESS and STATCOM for grid stability at Kayathar.
 
-## Suggested citation
 
-Manivasagam, S. (2026). *Design and Performance Analysis of a Hybrid Wind–Solar Power System with BESS and STATCOM for Grid Stability at the Kayathar Region*. Internship report, National Institute of Wind Energy, Chennai.
